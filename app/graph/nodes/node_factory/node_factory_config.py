@@ -1,4 +1,4 @@
-from node_type import NodeType
+from app.graph.nodes.node_type import NodeType
 
 
 class NodeFactoryConfig:

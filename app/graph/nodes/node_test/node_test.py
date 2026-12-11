@@ -1,5 +1,5 @@
 from graph.node_function.node_function import NodeFunction
-from node_type import NodeType
+from app.graph.nodes.node_type import NodeType
 
 
 class NodeTest(NodeFunction):

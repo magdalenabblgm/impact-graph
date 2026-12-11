@@ -1,7 +1,7 @@
-from node_base import NodeBase
-from node_type import NodeType
-from node_factory_base import NodeFactoryBase
-from node_factory_config import NodeFactoryConfig
+from app.graph.nodes.node_base import NodeBase
+from app.graph.nodes.node_type import NodeType
+from app.graph.nodes.node_factory.node_factory_base import NodeFactoryBase
+from app.graph.nodes.node_factory.node_factory_config import NodeFactoryConfig
 
 from graph.node_file.node_file import NodeFile
 from graph.node_function.node_function import NodeFunction

@@ -1,5 +1,5 @@
-from node_base import NodeBase
-from node_type import NodeType
+from app.graph.nodes.node_base import NodeBase
+from app.graph.nodes.node_type import NodeType
 
 
 class NodeFile(NodeBase):

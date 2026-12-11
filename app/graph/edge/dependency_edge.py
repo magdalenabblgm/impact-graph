@@ -1,4 +1,4 @@
-from edge_type import EdgeType
+from app.graph.edge.edge_type import EdgeType
 
 
 class DependencyEdge:

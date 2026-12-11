@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-from node_type import NodeType
+from app.graph.nodes.node_type import NodeType
 
 
 class NodeBase(ABC):
