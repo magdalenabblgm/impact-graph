@@ -1,43 +1,36 @@
-from app.graph.nodes.node_base import NodeBase
-from app.graph.nodes.node_type import NodeType
+from dataclasses import dataclass
+from app.graph.nodes import NodeBase, NodeType
 
 
+@dataclass(frozen=True)
 class NodeFunction(NodeBase):
-    # Represents a function in the dependency graph
+    # Represents a function or method in the analysed repository
 
-    def __init__(
-        self,
-        node_id: int,
-        name: str,
-        file_path: str,
-        start_line: int,
-        end_line: int
-    ):
-        self._id = node_id
-        self._name = name
-        self._file_path = file_path
-        self._start_line = start_line
-        self._end_line = end_line
+    file_path: str
+    qualified_name: str
+    start_line: int | None = None
+    end_line: int | None = None
+
+    @staticmethod
+    def build_id(file_path: str, qualified_name: str) -> str:
+        # Creates a unique identifier for the function
+        return f"function:{file_path}::{qualified_name}"
 
     @property
-    def id(self) -> int:
-        return self._id
+    def node_id(self) -> str:
+        # Returns the unique identifier of the function
+        return self.build_id(self.file_path, self.qualified_name)
+
+    @property
+    def node_type(self) -> NodeType:
+        # Returns the type of the graph node
+        return NodeType.FUNCTION
 
     @property
     def name(self) -> str:
-        return self._name
+        # Returns only the function name without its parent scope
+        return self.qualified_name.rsplit(".", 1)[-1]
 
-    @property
-    def file_path(self) -> str:
-        return self._file_path
-
-    @property
-    def start_line(self) -> int:
-        return self._start_line
-
-    @property
-    def end_line(self) -> int:
-        return self._end_line
-
-    def get_node_type(self) -> NodeType:
-        return NodeType.FUNCTION
+    def __str__(self) -> str:
+        # Returns a readable representation of the function
+        return f"Function({self.file_path}::{self.qualified_name})"
