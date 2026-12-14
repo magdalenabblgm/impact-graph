@@ -1,5 +1,4 @@
 from collections.abc import Iterable
-
 from app.graph.edges.edge_weight_calculator.edge_weight_calculator_base import EdgeWeightCalculatorBase
 
 
