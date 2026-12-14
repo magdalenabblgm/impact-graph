@@ -1,7 +1,7 @@
 from dataclasses import dataclass, field
 from collections.abc import Iterable
 
-from app.graph.edges.edge import EdgeBase
+from app.graph.edges.edge_base import EdgeBase
 from app.graph.edges.edge_call_site import EdgeCallSite
 from app.graph.edges.edge_type import EdgeType
 from app.graph.edges.edge_weight_calculator.edge_weight_calculator_base import EdgeWeightCalculatorBase

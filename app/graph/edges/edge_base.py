@@ -1,5 +1,4 @@
 from abc import ABC, abstractmethod
-
 from app.graph.edges.edge_type import EdgeType
 
 

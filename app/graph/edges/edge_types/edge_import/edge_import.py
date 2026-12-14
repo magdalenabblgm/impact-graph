@@ -1,6 +1,5 @@
 from dataclasses import dataclass, field
-
-from app.graph.edges.edge import EdgeBase
+from app.graph.edges.edge_base import EdgeBase
 from app.graph.edges.edge_type import EdgeType
 from app.graph.edges.edge_weight_calculator.edge_weight_calculator_factory.edge_weight_calculator_factory_base import EdgeWeightCalculatorFactoryBase
 

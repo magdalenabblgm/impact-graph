@@ -1,0 +1,1 @@
+# Defines the edge types package
