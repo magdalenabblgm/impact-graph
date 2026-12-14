@@ -11,6 +11,6 @@ class EdgeCoverageWeightCalculator(EdgeWeightCalculatorBase):
         if total_lines == 0:
             return 0.0
 
-        return self.parameters.base_coverage_weight * (
+        return self._parameters.base_coverage_weight * (
             executed_lines / total_lines
         )

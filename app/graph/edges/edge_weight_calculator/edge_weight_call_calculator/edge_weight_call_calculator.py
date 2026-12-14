@@ -11,15 +11,15 @@ class EdgeCallWeightCalculator(EdgeWeightCalculatorBase):
         no_propagation = 1.0
 
         for call_site in data:
-            probability = self.parameters.base_call_probability
+            probability = self._parameters.base_call_probability
 
             # Reduces the probability for conditional calls
             if call_site.conditional:
-                probability *= self.parameters.conditional_factor
+                probability *= self._parameters.conditional_factor
 
             # Reduces the probability for exception-protected calls
             if call_site.exception_guarded:
-                probability *= self.parameters.exception_guarded_factor
+                probability *= self._parameters.exception_guarded_factor
 
             no_propagation *= 1.0 - probability
 
