@@ -19,6 +19,6 @@ class EdgeImportWeightCalculator(EdgeWeightCalculatorBase):
         if total_imports == 0:
             return 0.0
 
-        return self.parameters.base_import_weight * (
+        return self._parameters.base_import_weight * (
             used_imports / total_imports
         )

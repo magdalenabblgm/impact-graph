@@ -1,0 +1,1 @@
+# Defines the coverage weight calculator package

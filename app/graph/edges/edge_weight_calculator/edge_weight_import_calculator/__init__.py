@@ -1,0 +1,1 @@
+# Defines the import weight calculator package
