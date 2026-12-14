@@ -6,7 +6,7 @@ from app.graph.edges.edge_weight_calculator.edge_weight_calculator_factory.edge_
 from app.graph.edges.edge_weight_calculator.edge_weight_call_calculator.edge_weight_call_calculator import EdgeCallWeightCalculator
 from app.graph.edges.edge_weight_calculator.edge_weight_coverage_calculator.edge_weight_coverage_calculator import EdgeCoverageWeightCalculator
 from app.graph.edges.edge_weight_calculator.edge_weight_import_calculator.edge_weight_import_calculator import EdgeImportWeightCalculator
-
+from app.graph.edges.edge_weight_calculator.edge_weight_contains_calculator.edge_weight_contains_calculator import EdgeContainsWeightCalculator
 
 class EdgeWeightCalculatorFactory(EdgeWeightCalculatorFactoryBase):
     # Creates edge weight calculators according to their dependency type
@@ -25,5 +25,8 @@ class EdgeWeightCalculatorFactory(EdgeWeightCalculatorFactoryBase):
 
         if edge_type == EdgeType.IMPORTS:
             return EdgeImportWeightCalculator(self._parameters)
+
+        if edge_type == EdgeType.CONTAINS:
+            return EdgeContainsWeightCalculator(self._parameters)
 
         raise ValueError(f"Unknown edge type: {edge_type}")

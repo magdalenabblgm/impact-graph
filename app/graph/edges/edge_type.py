@@ -7,3 +7,4 @@ class EdgeType(IntEnum):
     IMPORTS = 0
     CALLS = 1
     COVERS = 2
+    CONTAINS = 3

@@ -20,3 +20,6 @@ class EdgeWeightConfig:
 
     # COVERS: Base weight assigned to a connection between a function and a test
     base_coverage_weight: float = 0.5
+
+    # CONTAINS: Base weight assigned to a file containment dependency
+    base_contains_weight: float = 1.0
