@@ -1,7 +1,7 @@
 import ast
 from pathlib import Path
 import networkx as nx
-from app.analysis.extractors_summary import ExtractorsSummary
+from app.analysis.extractor.extractor_summary import ExtractorsSummary
 from app.graph.graph_builder.graph_builder.graph_entity_builder_base import GraphEntityBuilderBase
 from app.graph.nodes.node_base import NodeBase
 from app.graph.nodes.node_type import NodeType
