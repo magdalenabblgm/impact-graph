@@ -1,0 +1,1 @@
+from app.analysis.extractor.extractor_file.extractor_file import ExtractorFile

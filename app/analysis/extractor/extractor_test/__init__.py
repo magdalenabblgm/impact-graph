@@ -1,0 +1,1 @@
+from app.analysis.extractor.extractor_test.extractor_test import ExtractorTest
