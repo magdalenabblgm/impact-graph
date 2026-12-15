@@ -1,3 +1,4 @@
+
 from abc import ABC, abstractmethod
 from app.graph.edges.edge_type import EdgeType
 
@@ -28,3 +29,7 @@ class EdgeBase(ABC):
     def weight(self) -> float:
         # Returns the calculated edge weight
         raise NotImplementedError("Must be implemented")
+
+    def __str__(self) -> str:
+        # Returns a readable representation of the edge
+        return f"{self.source_id} -[{self.edge_type.name}]-> {self.target_id}"
